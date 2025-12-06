@@ -13,7 +13,7 @@ lerna-debug.log*
 *.swo
 *~
 .DS_Store
-
+.env
 # Build outputs
 dist/
 build/
